@@ -1,0 +1,17 @@
+node_modules/
+dist/
+# Your family never goes to GitHub: exports, media, finished atlases, corrections and keys stay on your machine.
+sources/*
+!sources/README.md
+atlas/
+out/
+*.ged
+*.gedcom
+*.zip
+!public/demo/*.zip
+edits.json
+.private-words
+.env*
+*.key
+.cache/
+.DS_Store

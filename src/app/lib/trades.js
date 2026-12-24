@@ -1,0 +1,22 @@
+/* What each family of trades meant.  General words, true of most of Europe and North America. */
+export const TRADE = {
+  land: ['The land', 'Until the 19th century, most people worked the soil. The words hide very different lives: a ploughman owned his team, a labourer only his arms.'],
+  textile: ['Cloth and thread', 'Weaving, spinning and sewing filled the winter in countless villages, long before factories. Women’s work is often there without being written down.'],
+  mine: ['The mines', 'Whole families went down, sometimes from the age of ten. Company files, when they survive, tell the injuries and the housing.'],
+  wood: ['Wood', 'Carpenters, joiners, coopers, wheelwrights and clog makers: a trade learnt over years and usually kept in the family.'],
+  iron: ['Iron and metal', 'The smith was also the vet, the locksmith and the neighbour everyone needed.'],
+  earth: ['Stone and clay', 'Masons left in spring and came home for winter, often hundreds of miles away. Look for their weddings along the road.'],
+  food: ['Bread, wine and table', 'The miller, the baker and the innkeeper knew everyone: they are often the witnesses in other people’s records.'],
+  leather: ['Leather', 'There was a shoemaker in every village. Tanneries stood by the water, downstream.'],
+  craft: ['Fine crafts', 'Buttons, brushes, combs, books: work done at home, by the piece, for a merchant in town.'],
+  water: ['The sea and rivers', 'Sailors appear in naval registers from the 17th century on, with their height, their ships and their absences.'],
+  commerce: ['Trade', 'Pedlars, merchants and shopkeepers moved more than others, and carried names from one region to the next.'],
+  arms: ['Arms', 'Military files describe faces when no portrait exists: height, hair, eyes, scars.'],
+  office: ['Public office', 'Clerks, notaries and mayors signed other people’s records. Their own signature is easy to find.'],
+  church: ['The Church', 'A priest in the family often means a sibling who could read, and a register kept with more care.'],
+  nobles: ['Lords and landowners', 'These lines are the best documented, and the most often invented. Check every link.'],
+  roads: ['Roads and rails', 'Carters, postmen, then railway workers: staff files follow them from station to station.'],
+  learning: ['Knowledge and care', 'Teachers, midwives, doctors, musicians. Midwives are named in hundreds of births.'],
+  house: ['The house', '“Housewife” or “no occupation” mostly means that nobody asked. Servants, nurses and laundresses often left home before fifteen.'],
+  workshop: ['Workshops and offices', '“Worker” or “employee” says little. The census and the factory’s archives may say where.'],
+};
